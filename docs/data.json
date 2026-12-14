@@ -37,7 +37,7 @@
           "kind": "absent",
           "term": "nicht zum kauf erhältlich",
           "visible": "playstation5 konsole - 1 tb nicht zum kauf erhältlich bezahle in bis zu 24 monatlichen raten mit klarna mehr erfahren mit dem kauf fortfahren w",
-          "html": "EHB2OYE\\\"})\":{\"__ref\":\"Product:PSD001-PSDE01929_59-PS5CONSOLEHB2OYE\"}}},\"translations\":{\"msgid_not_available_purchase\":\"Nicht zum Kauf erhältlich\"}}</script><div data-mfe-name=\"ctaWithPrice\" class=\"psw-root\" data-initial=\"env:fbfb1cb0-f6ce-11f1-ba70-4fff398ae023\"><div data-qa=\"mfeCtaMain\" aria-hidden=\"true\" class=\"psw-c-bg-"
+          "html": "EHB2OYE\\\"})\":{\"__ref\":\"Product:PSD001-PSDE01929_59-PS5CONSOLEHB2OYE\"}}},\"translations\":{\"msgid_not_available_purchase\":\"Nicht zum Kauf erhältlich\"}}</script><div data-mfe-name=\"ctaWithPrice\" class=\"psw-root\" data-initial=\"env:6c798170-f751-11f1-b7be-5b2443ee1f93\"><div data-qa=\"mfeCtaMain\" aria-hidden=\"true\" class=\"psw-c-bg-"
         },
         {
           "kind": "absent",
@@ -49,9 +49,9 @@
       "http_status": 200,
       "final_url": "https://www.playstation.com/de-de/ps5/1-tb-disc/",
       "content_bytes": 500128,
-      "sha256": "70b202276f57fe75bdbdc9d6876965458a75dc24606d9a5c5ea116ab068a9f07",
+      "sha256": "c6ce7aca454cd32c68460b39d6bd3c5530a21dfd72d347a32ca79510e6bfeebb",
       "product_id": "disc-one",
-      "checked_at": "2026-12-13T08:30:54+00:00"
+      "checked_at": "2026-12-14T00:06:40+00:00"
     },
     "disc-two": {
       "status": "UNKNOWN",
@@ -61,10 +61,10 @@
       "signals": [],
       "http_status": 200,
       "final_url": "https://www.playstation.com/de-de/ps5/1-tb-disc/product/two-dualsense-wireless-controllers-bundle/",
-      "content_bytes": 499875,
-      "sha256": "ea560463c2dade9ff1c37f0adc73f0f92ea6f9c5df829f23d60a3e242e8e7963",
+      "content_bytes": 498855,
+      "sha256": "28b34455f7429b6751b3496b46b11db44e8e19cf78e880ca83fc81464ed7d9b9",
       "product_id": "disc-two",
-      "checked_at": "2026-12-13T08:31:00+00:00"
+      "checked_at": "2026-12-14T00:06:46+00:00"
     },
     "digital-two": {
       "status": "UNKNOWN",
@@ -75,9 +75,9 @@
       "http_status": 200,
       "final_url": "https://www.playstation.com/de-de/ps5/digital-edition-825-gb/",
       "content_bytes": 558519,
-      "sha256": "abd5c882d019452d60c07dc4e13daf9a7b3126e473e18408ecdcee013b94f4ed",
+      "sha256": "adc7306d4d5406fb8823ef9b27ddcdc507f6df218be66a2134050fe7aa6bacf5",
       "product_id": "digital-two",
-      "checked_at": "2026-12-13T08:31:06+00:00"
+      "checked_at": "2026-12-14T00:06:52+00:00"
     }
   },
   "history": [
@@ -2849,6 +2849,58 @@
       "sha256": "abd5c882d019452d60c07dc4e13daf9a7b3126e473e18408ecdcee013b94f4ed",
       "product_id": "digital-two",
       "checked_at": "2026-12-13T08:31:06+00:00"
+    },
+    {
+      "status": "OUT_OF_STOCK",
+      "reason": "Sony: nicht zum kauf erhältlich",
+      "title_verified": true,
+      "identity_verified": true,
+      "signals": [
+        {
+          "kind": "absent",
+          "term": "nicht zum kauf erhältlich",
+          "visible": "playstation5 konsole - 1 tb nicht zum kauf erhältlich bezahle in bis zu 24 monatlichen raten mit klarna mehr erfahren mit dem kauf fortfahren w",
+          "html": "EHB2OYE\\\"})\":{\"__ref\":\"Product:PSD001-PSDE01929_59-PS5CONSOLEHB2OYE\"}}},\"translations\":{\"msgid_not_available_purchase\":\"Nicht zum Kauf erhältlich\"}}</script><div data-mfe-name=\"ctaWithPrice\" class=\"psw-root\" data-initial=\"env:6c798170-f751-11f1-b7be-5b2443ee1f93\"><div data-qa=\"mfeCtaMain\" aria-hidden=\"true\" class=\"psw-c-bg-"
+        },
+        {
+          "kind": "absent",
+          "term": "derzeit nicht vorrätig",
+          "visible": "like never before die ps5-konsole eröffnet völlig neue, unerwartete gaming-möglichkeiten. derzeit nicht vorrätig. schau bald wieder vorbei, wir sorgen für nachschub. suchst du jetzt gerade nach einer ps",
+          "html": "SOLEHB2OYE\",\"sku\":\"PSD001-PSDE01929_59-PS5CONSOLEHB2OYE-E000LG5OF\",\"name\":\"PlayStation®5 Konsole - 1 TB\",\"description\":\"Derzeit nicht vorrätig. Schau bald wieder vorbei, wir sorgen für Nachschub. Suchst du jetzt gerade nach einer PS5-Konsole? Entdecke unsere anderen Konsolen, die noch heute versandfertig sind. Ab Januar "
+        }
+      ],
+      "http_status": 200,
+      "final_url": "https://www.playstation.com/de-de/ps5/1-tb-disc/",
+      "content_bytes": 500128,
+      "sha256": "c6ce7aca454cd32c68460b39d6bd3c5530a21dfd72d347a32ca79510e6bfeebb",
+      "product_id": "disc-one",
+      "checked_at": "2026-12-14T00:06:40+00:00"
+    },
+    {
+      "status": "UNKNOWN",
+      "reason": "Нет подтверждённого сигнала наличия",
+      "title_verified": true,
+      "identity_verified": true,
+      "signals": [],
+      "http_status": 200,
+      "final_url": "https://www.playstation.com/de-de/ps5/1-tb-disc/product/two-dualsense-wireless-controllers-bundle/",
+      "content_bytes": 498855,
+      "sha256": "28b34455f7429b6751b3496b46b11db44e8e19cf78e880ca83fc81464ed7d9b9",
+      "product_id": "disc-two",
+      "checked_at": "2026-12-14T00:06:46+00:00"
+    },
+    {
+      "status": "UNKNOWN",
+      "reason": "Точный H1 выбранной комплектации не найден",
+      "title_verified": false,
+      "identity_verified": false,
+      "signals": [],
+      "http_status": 200,
+      "final_url": "https://www.playstation.com/de-de/ps5/digital-edition-825-gb/",
+      "content_bytes": 558519,
+      "sha256": "adc7306d4d5406fb8823ef9b27ddcdc507f6df218be66a2134050fe7aa6bacf5",
+      "product_id": "digital-two",
+      "checked_at": "2026-12-14T00:06:52+00:00"
     }
   ],
   "notifications": {
@@ -2862,5 +2914,5 @@
       "sent": false
     }
   },
-  "last_run_at": "2026-12-13T08:31:07+00:00"
+  "last_run_at": "2026-12-14T00:06:55+00:00"
 }
