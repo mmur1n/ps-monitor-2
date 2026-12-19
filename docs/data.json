@@ -37,7 +37,7 @@
           "kind": "absent",
           "term": "nicht zum kauf erhältlich",
           "visible": "playstation5 konsole - 1 tb nicht zum kauf erhältlich bezahle später. 0 % zinsen oder bis zu 24 monate. mehr erfahren mit dem kauf fortfahren w",
-          "html": "EHB2OYE\\\"})\":{\"__ref\":\"Product:PSD001-PSDE01929_59-PS5CONSOLEHB2OYE\"}}},\"translations\":{\"msgid_not_available_purchase\":\"Nicht zum Kauf erhältlich\"}}</script><div data-mfe-name=\"ctaWithPrice\" class=\"psw-root\" data-initial=\"env:66edff40-fb68-11f1-bfde-474ddcdab60d\"><div data-qa=\"mfeCtaMain\" aria-hidden=\"true\" class=\"psw-c-bg-"
+          "html": "EHB2OYE\\\"})\":{\"__ref\":\"Product:PSD001-PSDE01929_59-PS5CONSOLEHB2OYE\"}}},\"translations\":{\"msgid_not_available_purchase\":\"Nicht zum Kauf erhältlich\"}}</script><div data-mfe-name=\"ctaWithPrice\" class=\"psw-root\" data-initial=\"env:274acb90-fb98-11f1-9db7-b953a90b1e90\"><div data-qa=\"mfeCtaMain\" aria-hidden=\"true\" class=\"psw-c-bg-"
         },
         {
           "kind": "absent",
@@ -49,9 +49,9 @@
       "http_status": 200,
       "final_url": "https://www.playstation.com/de-de/ps5/1-tb-disc/",
       "content_bytes": 500126,
-      "sha256": "07cde44f0d3bacb4861046246087427bc57cb4730c3d4f2755d1c174ddebb1eb",
+      "sha256": "3bce2c26e3bcc0d9bd01c558866336c04317ec15d2e366679c7910b52cd18739",
       "product_id": "disc-one",
-      "checked_at": "2026-12-19T05:01:13+00:00"
+      "checked_at": "2026-12-19T10:40:43+00:00"
     },
     "disc-two": {
       "status": "UNKNOWN",
@@ -61,23 +61,23 @@
       "signals": [],
       "http_status": 200,
       "final_url": "https://www.playstation.com/de-de/ps5/1-tb-disc/product/two-dualsense-wireless-controllers-bundle/",
-      "content_bytes": 499874,
-      "sha256": "c0e711f2bc296553b3b3aece0df44d69fc458dc64ce3c12fb3b09c283c70175f",
+      "content_bytes": 498853,
+      "sha256": "a089657e04a7a8d73f949a4e86becde1c5f1d80df7d7263dc8da684cf75fb986",
       "product_id": "disc-two",
-      "checked_at": "2026-12-19T05:01:19+00:00"
+      "checked_at": "2026-12-19T10:40:49+00:00"
     },
     "digital-two": {
-      "status": "ERROR",
-      "reason": "ValueError: Unexpected redirect: https://www.playstation.com/qit-eu/view?c=sonyemea&e=pdcdede0930&ver=javascript-5.0.1&cver=224&man=",
-      "signals": [],
+      "status": "UNKNOWN",
+      "reason": "Точный H1 выбранной комплектации не найден",
       "title_verified": false,
       "identity_verified": false,
-      "http_status": null,
-      "final_url": null,
-      "content_bytes": null,
-      "sha256": null,
+      "signals": [],
+      "http_status": 200,
+      "final_url": "https://www.playstation.com/de-de/ps5/digital-edition-825-gb/",
+      "content_bytes": 558517,
+      "sha256": "55f5344eaa2d656b362ff6bdd4ea9c1c5586f5c4d7342a350ba12b22146b7850",
       "product_id": "digital-two",
-      "checked_at": "2026-12-19T05:01:25+00:00"
+      "checked_at": "2026-12-19T10:40:55+00:00"
     }
   },
   "history": [
@@ -3668,6 +3668,58 @@
       "sha256": null,
       "product_id": "digital-two",
       "checked_at": "2026-12-19T05:01:25+00:00"
+    },
+    {
+      "status": "OUT_OF_STOCK",
+      "reason": "Sony: nicht zum kauf erhältlich",
+      "title_verified": true,
+      "identity_verified": true,
+      "signals": [
+        {
+          "kind": "absent",
+          "term": "nicht zum kauf erhältlich",
+          "visible": "playstation5 konsole - 1 tb nicht zum kauf erhältlich bezahle später. 0 % zinsen oder bis zu 24 monate. mehr erfahren mit dem kauf fortfahren w",
+          "html": "EHB2OYE\\\"})\":{\"__ref\":\"Product:PSD001-PSDE01929_59-PS5CONSOLEHB2OYE\"}}},\"translations\":{\"msgid_not_available_purchase\":\"Nicht zum Kauf erhältlich\"}}</script><div data-mfe-name=\"ctaWithPrice\" class=\"psw-root\" data-initial=\"env:274acb90-fb98-11f1-9db7-b953a90b1e90\"><div data-qa=\"mfeCtaMain\" aria-hidden=\"true\" class=\"psw-c-bg-"
+        },
+        {
+          "kind": "absent",
+          "term": "derzeit nicht vorrätig",
+          "visible": "like never before die ps5-konsole eröffnet völlig neue, unerwartete gaming-möglichkeiten. derzeit nicht vorrätig. schau bald wieder vorbei, wir sorgen für nachschub. suchst du jetzt gerade nach einer ps",
+          "html": "SOLEHB2OYE\",\"sku\":\"PSD001-PSDE01929_59-PS5CONSOLEHB2OYE-E000LG5OF\",\"name\":\"PlayStation®5 Konsole - 1 TB\",\"description\":\"Derzeit nicht vorrätig. Schau bald wieder vorbei, wir sorgen für Nachschub. Suchst du jetzt gerade nach einer PS5-Konsole? Entdecke unsere anderen Konsolen, die noch heute versandfertig sind. Ab Januar "
+        }
+      ],
+      "http_status": 200,
+      "final_url": "https://www.playstation.com/de-de/ps5/1-tb-disc/",
+      "content_bytes": 500126,
+      "sha256": "3bce2c26e3bcc0d9bd01c558866336c04317ec15d2e366679c7910b52cd18739",
+      "product_id": "disc-one",
+      "checked_at": "2026-12-19T10:40:43+00:00"
+    },
+    {
+      "status": "UNKNOWN",
+      "reason": "Нет подтверждённого сигнала наличия",
+      "title_verified": true,
+      "identity_verified": true,
+      "signals": [],
+      "http_status": 200,
+      "final_url": "https://www.playstation.com/de-de/ps5/1-tb-disc/product/two-dualsense-wireless-controllers-bundle/",
+      "content_bytes": 498853,
+      "sha256": "a089657e04a7a8d73f949a4e86becde1c5f1d80df7d7263dc8da684cf75fb986",
+      "product_id": "disc-two",
+      "checked_at": "2026-12-19T10:40:49+00:00"
+    },
+    {
+      "status": "UNKNOWN",
+      "reason": "Точный H1 выбранной комплектации не найден",
+      "title_verified": false,
+      "identity_verified": false,
+      "signals": [],
+      "http_status": 200,
+      "final_url": "https://www.playstation.com/de-de/ps5/digital-edition-825-gb/",
+      "content_bytes": 558517,
+      "sha256": "55f5344eaa2d656b362ff6bdd4ea9c1c5586f5c4d7342a350ba12b22146b7850",
+      "product_id": "digital-two",
+      "checked_at": "2026-12-19T10:40:55+00:00"
     }
   ],
   "notifications": {
@@ -3681,5 +3733,5 @@
       "sent": false
     }
   },
-  "last_run_at": "2026-12-19T05:01:27+00:00"
+  "last_run_at": "2026-12-19T10:40:57+00:00"
 }
